@@ -18,7 +18,7 @@
 
 - 版本：v1.7.0
 - GitHub Release：https://github.com/xiao-danbao/dandan-editor-updates/releases/tag/v1.7.0
-- Windows 自动更新包：`dandan-editor-windows-1.7.0.zip`（31783215 bytes，SHA-256 `e0390c9c6cfee97c430fc8068bd9356c3cff023df4d804ad867e92ebe0625931`）
+- Windows 自动更新包：`dandan-editor-windows-1.7.0.zip`（31786085 bytes，SHA-256 `e71933fc315ac0fbe86d46071f92cbc613cac4450bb06ceeab9849a51fb7056b`）
 - Windows 完整运行包：`dandan-editor-windows-full-1.7.0.zip`
 - Android APK：`dandan-editor-android-1.7.0.apk`（34023217 bytes，SHA-256 `f958920d7f5e6cb8b2f4652e064a3ec75313422cf4308d264e849c64bd48d96a`）
 

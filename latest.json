@@ -1,7 +1,7 @@
 {
   "version": "1.7.0",
   "notes": "自动更新改用 GitHub Releases（不再使用 Supabase Storage）：更新清单依次尝试 GitHub Release、raw 与国内镜像；下载优先 GitHub 官方，失败、卡住或速度低于约 80 KB/s 时自动切换 ghproxy.io / gh-proxy.org / ghfast.top / gh-proxy.com，状态栏显示当前下载源。Windows 与 Android 同步升级到 v1.7.0。",
-  "published_at": "2026-12-28T13:49:40+08:00",
+  "published_at": "2026-12-28T14:01:19+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -11,8 +11,8 @@
   "windows": {
     "version": "1.7.0",
     "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.7.0/dandan-editor-windows-1.7.0.zip",
-    "size": 31783215,
-    "sha256": "e0390c9c6cfee97c430fc8068bd9356c3cff023df4d804ad867e92ebe0625931"
+    "size": 31786085,
+    "sha256": "e71933fc315ac0fbe86d46071f92cbc613cac4450bb06ceeab9849a51fb7056b"
   },
   "android": {
     "version_code": 13,
