@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "notes": "自动更新改用 GitHub Releases（不再使用 Supabase Storage）：更新清单依次尝试 GitHub Release、raw 与国内镜像；下载优先 GitHub 官方，失败、卡住或速度低于约 80 KB/s 时自动切换 ghproxy.io / gh-proxy.org / ghfast.top / gh-proxy.com，状态栏显示当前下载源。Windows 与 Android 同步升级到 v1.7.0。",
-  "published_at": "2026-12-28T14:01:19+08:00",
+  "version": "1.7.1",
+  "notes": "v1.7.1：导出 Skill 素材包新增导出分组选择功能，支持勾选/取消分组、全选/清空，只导出所选分组中已改完名的照片并保留人物与改完名信息；导出包 config.export_scope / selected_groups、photo_stats.json 与 README 记录导出范围。Windows 与 Android 同步升级，自动更新继续使用 GitHub Releases + 国内镜像慢速/失败自动切换。",
+  "published_at": "2026-12-28T14:32:16+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.7.0",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.7.0/dandan-editor-windows-1.7.0.zip",
-    "size": 31786085,
-    "sha256": "e71933fc315ac0fbe86d46071f92cbc613cac4450bb06ceeab9849a51fb7056b"
+    "version": "1.7.1",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.7.1/dandan-editor-windows-1.7.1.zip",
+    "size": 31793152,
+    "sha256": "12fd5a6d791b2485b6ee9be0ecb768100d83ae1cfaa6152307beb2d5345ffe76"
   },
   "android": {
-    "version_code": 13,
-    "version_name": "1.7.0",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.7.0/dandan-editor-android-1.7.0.apk",
+    "version_code": 14,
+    "version_name": "1.7.1",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.7.1/dandan-editor-android-1.7.1.apk",
     "size": 34023217,
-    "sha256": "f958920d7f5e6cb8b2f4652e064a3ec75313422cf4308d264e849c64bd48d96a"
+    "sha256": "5015f6392d555be0f673cc082e4d96c2b0c98d7850fc25ff2ede8571597e951f"
   }
 }
