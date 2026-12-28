@@ -1,12 +1,12 @@
 {
   "version": "1.7.0",
-  "notes": "自动更新改用 GitHub Releases（不再使用 Supabase Storage）：更新清单依次尝试 GitHub Release、raw 与国内镜像；下载优先 GitHub 官方，失败、卡住或速度低于约 80 KB/s 时自动切换 gh-proxy.com / gh-proxy.org / ghproxy.io / ghfast.top，状态栏显示当前下载源。Windows 与 Android 同步升级到 v1.7.0。",
-  "published_at": "2026-12-28T13:46:02+08:00",
+  "notes": "自动更新改用 GitHub Releases（不再使用 Supabase Storage）：更新清单依次尝试 GitHub Release、raw 与国内镜像；下载优先 GitHub 官方，失败、卡住或速度低于约 80 KB/s 时自动切换 ghproxy.io / gh-proxy.org / ghfast.top / gh-proxy.com，状态栏显示当前下载源。Windows 与 Android 同步升级到 v1.7.0。",
+  "published_at": "2026-12-28T13:49:40+08:00",
   "mirrors": [
-    "https://gh-proxy.com/",
-    "https://gh-proxy.org/",
     "https://ghproxy.io/",
-    "https://ghfast.top/"
+    "https://gh-proxy.org/",
+    "https://ghfast.top/",
+    "https://gh-proxy.com/"
   ],
   "windows": {
     "version": "1.7.0",

@@ -8,10 +8,10 @@
 
 - 更新清单：`https://github.com/xiao-danbao/dandan-editor-updates/releases/latest/download/latest.json`（备用：`https://raw.githubusercontent.com/xiao-danbao/dandan-editor-updates/main/latest.json`）
 - 更新清单按顺序尝试 GitHub Release、raw 与镜像站；下载优先 GitHub 官方，失败、长时间无数据或速度低于约 80 KB/s 时自动切换国内镜像：
-  - https://gh-proxy.com/
-  - https://gh-proxy.org/
   - https://ghproxy.io/
+  - https://gh-proxy.org/
   - https://ghfast.top/
+  - https://gh-proxy.com/
 - 下载完成后校验文件大小与 SHA-256；全部候选失败才提示失败。
 
 ## 当前版本
