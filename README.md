@@ -16,12 +16,12 @@
 
 ## 当前版本
 
-- Windows 版本：v1.8.8
-- Android 版本：v1.8.2（versionCode 17）
-- Web 版本：v1.8.5（https://xiao-danbao.github.io/）
-- GitHub Release：https://github.com/xiao-danbao/dandan-editor-updates/releases/tag/v1.8.8
-- Windows 自动更新包：`dandan-editor-windows-1.8.8.zip`（32304447 bytes，SHA-256 `e6c06345cb296c17ba25cac0a4ff37d77b59c0f4266dbaa449894020c50d94ac`）
-- Windows 完整运行包：`dandan-editor-windows-full-1.8.8.zip`
-- Android APK：`dandan-editor-android-1.8.2.apk`（34072405 bytes，SHA-256 `0aed57df1230dd0d86745d2d43bfd35426e604f5770c0f656e83badc5242b8fe`）
+- Windows 版本：v1.8.9
+- Android 版本：v1.8.3（versionCode 18）
+- Web 版本：v1.8.6（https://xiao-danbao.github.io/）
+- GitHub Release：https://github.com/xiao-danbao/dandan-editor-updates/releases/tag/v1.8.9
+- Windows 自动更新包：`dandan-editor-windows-1.8.9.zip`（32327030 bytes，SHA-256 `4d18bf781e3b5c2b03a6e4307248e8e0ed93afcc2cb7d2abeba5253b951942ad`）
+- Windows 完整运行包：`dandan-editor-windows-full-1.8.9.zip`
+- Android APK：`dandan-editor-android-1.8.3.apk`（34072405 bytes，SHA-256 `1e21377f97374750be5e63f6e33bf40c3c7bea449107a82e87043d0b3cd09cb9`）
 
 `latest.json` 同时保留在 main 分支与每个 Release 资产中。
