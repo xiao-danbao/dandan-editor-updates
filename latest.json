@@ -1,7 +1,7 @@
 {
-  "version": "1.8.9",
-  "notes": "v1.8.9：全端新增批量删除照片（顶部批量进入多选，支持全选/取消全选、确认后删除所选）；设置→分组中删除自定义分组会连同组内全部照片一起删除，不再移到未分组；分组列表新增「未分组」行（显示张数、不可改名），删除未分组会清空所有未分组照片；Web 访客模式不显示批量删除入口且操作被拦截。Windows 更新到 v1.8.9，Android 更新到 v1.8.3（versionCode 18），Web 更新到 v1.8.6（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-29T16:34:42+08:00",
+  "version": "1.9.0",
+  "notes": "v1.9.0：名称历史改为仅管理员可查看与操作，普通成员和访客隐藏历史入口且服务端不再下发或允许读取他人的历史记录（普通成员仍可改名并记录自己的改名用于撤回）；优化三端云端访问稳定性：网络请求统一增加超时识别、指数退避重试与随机抖动，登录/注册/刷新令牌不自动重试，同步登录态失效自动刷新重试一次，同步失败重试间隔逐次延长并抖动；修复普通成员上传改名历史的兼容问题。Windows 更新到 v1.9.0，Android 更新到 v1.8.4（versionCode 19），Web 更新到 v1.8.7（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-29T17:14:03+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.8.9",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.9/dandan-editor-windows-1.8.9.zip",
-    "size": 32327030,
-    "sha256": "4d18bf781e3b5c2b03a6e4307248e8e0ed93afcc2cb7d2abeba5253b951942ad"
+    "version": "1.9.0",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.0/dandan-editor-windows-1.9.0.zip",
+    "size": 32329551,
+    "sha256": "f14458b4177421b544a4a5ae2eac94c7c2bbbdd019f714a7cfa51dfea32435f8"
   },
   "android": {
-    "version_code": 18,
-    "version_name": "1.8.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.9/dandan-editor-android-1.8.3.apk",
+    "version_code": 19,
+    "version_name": "1.8.4",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.0/dandan-editor-android-1.8.4.apk",
     "size": 34072405,
-    "sha256": "1e21377f97374750be5e63f6e33bf40c3c7bea449107a82e87043d0b3cd09cb9"
+    "sha256": "85a17d653b4b55d896eb3a1f9de00b6354a48bb67e662a5f3953b2d68b6671e9"
   }
 }
