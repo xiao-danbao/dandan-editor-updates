@@ -1,7 +1,7 @@
 {
-  "version": "1.8.2",
-  "notes": "v1.8.2：修复 Windows 端窗口不是圆角的问题：恢复 Windows 11 DWM 原生圆角裁剪，普通窗口四角均为圆角，同时保留原生最大化/还原动画、Aero Snap、DWM 阴影与边缘缩放；最大化自动贴合工作区不出现圆角漏边。Android 保持 v1.8.1（versionCode 16），Web 保持 v1.8.2。",
-  "published_at": "2026-12-29T12:04:13+08:00",
+  "version": "1.8.3",
+  "notes": "v1.8.3：为 Windows 端加入蛋蛋剪辑站专属软件图标（内嵌 exe，并统一用于窗口标题栏、任务栏、桌面与开始菜单快捷方式）；修复切换照片时照片闪烁的问题（前后切换改为缩略图预热 + 双缓冲无缝切换，列表切回卡片第一帧即显示照片，不再闪出深色空白或旧画面）。Android 保持 v1.8.1（versionCode 16），Web 保持 v1.8.2。",
+  "published_at": "2026-12-29T12:24:34+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,15 +9,15 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.8.2",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.2/dandan-editor-windows-1.8.2.zip",
-    "size": 31903704,
-    "sha256": "a6e5ceeac94db676d8356e46f7c043ba0ec5ab89d013ddb8bc515b329d2ce7de"
+    "version": "1.8.3",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.3/dandan-editor-windows-1.8.3.zip",
+    "size": 32246362,
+    "sha256": "e0ccb2adaf092b5429c7acc03aac5ded6f19fc706a2d67b33b5a7bd0682b6e75"
   },
   "android": {
     "version_code": 16,
     "version_name": "1.8.1",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.2/dandan-editor-android-1.8.1.apk",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.3/dandan-editor-android-1.8.1.apk",
     "size": 34056021,
     "sha256": "a31e64732de5e0ba392dcc09b5873051e4bb19522b27de0538d68b0cc8500720"
   }
