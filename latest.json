@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
-  "notes": "v1.9.1：修复命名模板无法开启的问题——Windows / Web / Android 切换「命名模板」开关后立即保存并自动同步云端，无需再单独点击保存按钮，重新打开设置或重启后保持开启；模板文本与变量仍可点保存模板手动保存。Android 更新到 v1.8.6（versionCode 21）：修复 Android 端选中「未分组」时显示空列表、与 Web 云端数据不一致的问题，并修正历史本地错误分组标识。Windows 为 v1.9.1，Web 为 v1.8.8（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-29T19:07:55+08:00",
+  "version": "1.9.2",
+  "notes": "v1.9.2：修复云端数据不统一——Windows 端删除照片后，因本地删除记录仍携带已删除分组的旧 group_id，云端写入触发外键约束失败，导致删除墓碑一直未上传、Web 端仍显示已删除的未分组照片。现推送删除记录时强制清空 group_id，并校验活动照片的分组引用，Web / Android 同步逻辑同步加固。Windows 更新到 v1.9.2，Android 更新到 v1.8.7（versionCode 22），Web 更新到 v1.8.9（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-29T19:23:52+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.9.1",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-windows-1.9.1.zip",
-    "size": 32329561,
-    "sha256": "b28139061c24915be344b2b77013904d03eafe94533abd9ed601f7d8477940be"
+    "version": "1.9.2",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.2/dandan-editor-windows-1.9.2.zip",
+    "size": 32330093,
+    "sha256": "ea10dcc492b9555f66920e93e13493be49bc34e97f20c32eb9e244db30f44e89"
   },
   "android": {
-    "version_code": 21,
-    "version_name": "1.8.6",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-android-1.8.6.apk",
+    "version_code": 22,
+    "version_name": "1.8.7",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.2/dandan-editor-android-1.8.7.apk",
     "size": 34072405,
-    "sha256": "3d6a5fca4bea54d32d3971e6bde0a1a3394106a9fe5fc18a6cd3ddda854f55f1"
+    "sha256": "cb31a12e60e5012169b56293ab2c6847270a851bc0929e7bf777ff0d42276a83"
   }
 }
