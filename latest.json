@@ -1,7 +1,7 @@
 {
-  "version": "1.8.5",
-  "notes": "v1.8.5：修复 Windows 端删除当前照片后跳回第一张的问题。删除当前照片时会直接切换到下一张（删除最后一张则切到上一张），保持在相邻照片位置。Android 保持 v1.8.1（versionCode 16），Web 保持 v1.8.2。",
-  "published_at": "2026-12-29T13:29:41+08:00",
+  "version": "1.8.6",
+  "notes": "v1.8.6：Windows 端支持按素材所在文件夹名称智能识别并自动创建分组，支持整个文件夹拖入递归导入；自动清理日期、序号、括号等前后缀，同名分组自动新建带序号分组。Android 保持 v1.8.1（versionCode 16），Web 保持 v1.8.4。",
+  "published_at": "2026-12-29T14:33:38+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,15 +9,15 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.8.5",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.5/dandan-editor-windows-1.8.5.zip",
-    "size": 32247487,
-    "sha256": "006599cb3e1c14fcd93bc0814d8cc2de9d72fe954aa212b65871c576f98a25e7"
+    "version": "1.8.6",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.6/dandan-editor-windows-1.8.6.zip",
+    "size": 32253054,
+    "sha256": "2e2a1e040222ea8f4f6963e7595ea9589caeca4e7b3c90e3ceaba41b3ab8d4bb"
   },
   "android": {
     "version_code": 16,
     "version_name": "1.8.1",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.5/dandan-editor-android-1.8.1.apk",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.6/dandan-editor-android-1.8.1.apk",
     "size": 34056021,
     "sha256": "a31e64732de5e0ba392dcc09b5873051e4bb19522b27de0538d68b0cc8500720"
   }
