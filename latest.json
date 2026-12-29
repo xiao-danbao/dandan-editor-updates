@@ -1,7 +1,7 @@
 {
-  "version": "1.8.6",
-  "notes": "v1.8.6：Windows 端支持按素材所在文件夹名称智能识别并自动创建分组，支持整个文件夹拖入递归导入；自动清理日期、序号、括号等前后缀，同名分组自动新建带序号分组。Android 保持 v1.8.1（versionCode 16），Web 保持 v1.8.4。",
-  "published_at": "2026-12-29T14:33:38+08:00",
+  "version": "1.8.7",
+  "notes": "v1.8.7：Windows 端修复拖入整个文件夹时提示“没有可用素材 / 没有可导入素材”的 bug；Windows / Android / Web 全端新增「名称历史」：顶栏「历史」查看整个素材库的改名记录，每张照片的「历史」查看单张照片的改名轨迹，自动标注手动改名、套用模板、撤回改名、恢复历史，显示旧名 → 新名、操作人、角色、设备与时间，支持一键恢复任意历史名称，恢复本身新增一条历史；照片删除后历史保留，仅管理员可查看。Android 升级 v1.8.2（versionCode 17），Web 升级 v1.8.5。",
+  "published_at": "2026-12-29T15:28:20+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.8.6",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.6/dandan-editor-windows-1.8.6.zip",
-    "size": 32253054,
-    "sha256": "2e2a1e040222ea8f4f6963e7595ea9589caeca4e7b3c90e3ceaba41b3ab8d4bb"
+    "version": "1.8.7",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.7/dandan-editor-windows-1.8.7.zip",
+    "size": 32304091,
+    "sha256": "e2e79fa379472eaa249683613f7cbc96659485ed27cd23d51ced5def4959a503"
   },
   "android": {
-    "version_code": 16,
-    "version_name": "1.8.1",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.6/dandan-editor-android-1.8.1.apk",
-    "size": 34056021,
-    "sha256": "a31e64732de5e0ba392dcc09b5873051e4bb19522b27de0538d68b0cc8500720"
+    "version_code": 17,
+    "version_name": "1.8.2",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.7/dandan-editor-android-1.8.2.apk",
+    "size": 34072405,
+    "sha256": "0aed57df1230dd0d86745d2d43bfd35426e604f5770c0f656e83badc5242b8fe"
   }
 }
