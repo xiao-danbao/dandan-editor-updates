@@ -16,10 +16,13 @@
 
 ## 当前版本
 
-- 版本：v1.8.1
-- GitHub Release：https://github.com/xiao-danbao/dandan-editor-updates/releases/tag/v1.8.1
-- Windows 自动更新包：`dandan-editor-windows-1.8.1.zip`（31903253 bytes，SHA-256 `bb3d9d8bcd055544f70a12cea1c8928b4020f19f55519cccbe5e548de04ebd53`）
-- Windows 完整运行包：`dandan-editor-windows-full-1.8.1.zip`
+- Windows 版本：v1.8.2
+- Android 版本：v1.8.1（versionCode 16）
+- GitHub Release：https://github.com/xiao-danbao/dandan-editor-updates/releases/tag/v1.8.2
+- Windows 自动更新包：`dandan-editor-windows-1.8.2.zip`（31903704 bytes，SHA-256 `a6e5ceeac94db676d8356e46f7c043ba0ec5ab89d013ddb8bc515b329d2ce7de`）
+- Windows 完整运行包：`dandan-editor-windows-full-1.8.2.zip`
 - Android APK：`dandan-editor-android-1.8.1.apk`（34056021 bytes，SHA-256 `a31e64732de5e0ba392dcc09b5873051e4bb19522b27de0538d68b0cc8500720`）
 
-`latest.json` 同时保留在 main 分支与每个 Release 资产中。旧版客户端（v1.6.4 及之前）仍从 Supabase Storage 的过渡清单引导升级到 v1.7.1，之后完全走本仓库升级到最新版本。
+`latest.json` 同时保留在 main 分支与每个 Release 资产中。
+
+旧版客户端（v1.6.4 及之前）仍从 Supabase Storage 的过渡清单引导升级到最新版本。
