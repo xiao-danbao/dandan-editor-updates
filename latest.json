@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "notes": "v1.9.0：名称历史改为仅管理员可查看与操作，普通成员和访客隐藏历史入口且服务端不再下发或允许读取他人的历史记录（普通成员仍可改名并记录自己的改名用于撤回）；优化三端云端访问稳定性：网络请求统一增加超时识别、指数退避重试与随机抖动，登录/注册/刷新令牌不自动重试，同步登录态失效自动刷新重试一次，同步失败重试间隔逐次延长并抖动；修复普通成员上传改名历史的兼容问题。Windows 更新到 v1.9.0，Android 更新到 v1.8.4（versionCode 19），Web 更新到 v1.8.7（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-29T17:14:03+08:00",
+  "version": "1.9.1",
+  "notes": "v1.9.1：修复命名模板无法开启的问题——Windows / Web / Android 切换「命名模板」开关后立即保存并自动同步云端，无需再单独点击保存按钮，重新打开设置或重启后保持开启；Android 修复后台同步时重置模板编辑态的问题；模板文本与变量仍可点保存模板手动保存。Windows 更新到 v1.9.1，Android 更新到 v1.8.5（versionCode 20），Web 更新到 v1.8.8（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-29T17:40:58+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.9.0",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.0/dandan-editor-windows-1.9.0.zip",
-    "size": 32329551,
-    "sha256": "f14458b4177421b544a4a5ae2eac94c7c2bbbdd019f714a7cfa51dfea32435f8"
+    "version": "1.9.1",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-windows-1.9.1.zip",
+    "size": 32329561,
+    "sha256": "b28139061c24915be344b2b77013904d03eafe94533abd9ed601f7d8477940be"
   },
   "android": {
-    "version_code": 19,
-    "version_name": "1.8.4",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.0/dandan-editor-android-1.8.4.apk",
+    "version_code": 20,
+    "version_name": "1.8.5",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-android-1.8.5.apk",
     "size": 34072405,
-    "sha256": "85a17d653b4b55d896eb3a1f9de00b6354a48bb67e662a5f3953b2d68b6671e9"
+    "sha256": "4a55ef7be2dbf11d13bf78fa23f8e75d77eaaf2f0cd2e031bbc59b609fd73d99"
   }
 }
