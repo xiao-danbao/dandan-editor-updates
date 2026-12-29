@@ -1,7 +1,7 @@
 {
   "version": "1.9.1",
-  "notes": "v1.9.1：修复命名模板无法开启的问题——Windows / Web / Android 切换「命名模板」开关后立即保存并自动同步云端，无需再单独点击保存按钮，重新打开设置或重启后保持开启；Android 修复后台同步时重置模板编辑态的问题；模板文本与变量仍可点保存模板手动保存。Windows 更新到 v1.9.1，Android 更新到 v1.8.5（versionCode 20），Web 更新到 v1.8.8（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-29T17:40:58+08:00",
+  "notes": "v1.9.1：修复命名模板无法开启的问题——Windows / Web / Android 切换「命名模板」开关后立即保存并自动同步云端，无需再单独点击保存按钮，重新打开设置或重启后保持开启；模板文本与变量仍可点保存模板手动保存。Android 更新到 v1.8.6（versionCode 21）：修复 Android 端选中「未分组」时显示空列表、与 Web 云端数据不一致的问题，并修正历史本地错误分组标识。Windows 为 v1.9.1，Web 为 v1.8.8（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-29T19:07:55+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -15,10 +15,10 @@
     "sha256": "b28139061c24915be344b2b77013904d03eafe94533abd9ed601f7d8477940be"
   },
   "android": {
-    "version_code": 20,
-    "version_name": "1.8.5",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-android-1.8.5.apk",
+    "version_code": 21,
+    "version_name": "1.8.6",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.1/dandan-editor-android-1.8.6.apk",
     "size": 34072405,
-    "sha256": "4a55ef7be2dbf11d13bf78fa23f8e75d77eaaf2f0cd2e031bbc59b609fd73d99"
+    "sha256": "3d6a5fca4bea54d32d3971e6bde0a1a3394106a9fe5fc18a6cd3ddda854f55f1"
   }
 }
