@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "notes": "v1.8.0：全平台拍照上传上线：Windows 顶栏新增「截屏」按钮与 Ctrl+Shift+A 全局截图，隐藏主窗后框选桌面区域，预览确认/重拍/取消，自动命名「截图_yyyyMMdd_HHmmss.png」、加入当前分组并同步云端；Android v1.8.0 支持系统相机拍照上传；Web v1.8.1 支持手机/桌面浏览器拍照与摄像头切换。三端共用同一套云端字段与同步兼容层，旧版本数据仍可互通查看。自动更新继续使用 GitHub Releases + 国内镜像慢速/失败自动切换。",
-  "published_at": "2026-12-29T00:22:07+08:00",
+  "version": "1.8.1",
+  "notes": "v1.8.1：优化全平台拍照/截屏上传：确认弹窗支持连续拍多张待导入队列（逐张切换/删除、必填独立文件名、非法字符过滤、固定后缀、重名序号提示），整批共用分组下拉（默认当前分组）；手机/摄像头照片自动纠偏 EXIF、长边 2560px、JPEG 0.92，Windows 桌面截屏保持 PNG 无损、长边 3200px；导入复用预处理主图/720 缩略图/尺寸/SHA-256 去重缓存，命名即计入 Skill 导出统计，三端数据与旧版本兼容。Web 更新至 v1.8.2（网页自托管版本号独立递增），Windows/Android 为 v1.8.1。自动更新继续使用 GitHub Releases + 国内镜像慢速/失败自动切换。",
+  "published_at": "2026-12-29T11:07:25+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -9,16 +9,16 @@
     "https://gh-proxy.com/"
   ],
   "windows": {
-    "version": "1.8.0",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.0/dandan-editor-windows-1.8.0.zip",
-    "size": 31836139,
-    "sha256": "007d6c1127c507f61e082c27b2b6404dc5facef24a3dd11b7815e43c3edaf252"
+    "version": "1.8.1",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.1/dandan-editor-windows-1.8.1.zip",
+    "size": 31903253,
+    "sha256": "bb3d9d8bcd055544f70a12cea1c8928b4020f19f55519cccbe5e548de04ebd53"
   },
   "android": {
-    "version_code": 15,
-    "version_name": "1.8.0",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.0/dandan-editor-android-1.8.0.apk",
-    "size": 34039637,
-    "sha256": "5bdfac9e1e39063c4fe256423fbd3f9c6b74135c8fd040d2192d3574dc618ac8"
+    "version_code": 16,
+    "version_name": "1.8.1",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.8.1/dandan-editor-android-1.8.1.apk",
+    "size": 34056021,
+    "sha256": "a31e64732de5e0ba392dcc09b5873051e4bb19522b27de0538d68b0cc8500720"
   }
 }
