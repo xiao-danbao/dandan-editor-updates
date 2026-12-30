@@ -1,7 +1,7 @@
 {
-  "version": "1.9.9",
-  "notes": "GitHub Release v1.9.9：Android 端更新到 1.9.4（versionCode 29），底栏所有图标接入按语义定制的活泼弹性动效。点击与切换选中时触发：卡面/列表图标翻转并弹性放大；历史时钟左右回摆；设置齿轮带回弹旋转；相机快门按压缩放并轻微晃动；导入加号旋转展开；点击已选中的拍照/导入也会单独反馈，静止时不循环播放，并遵循系统减少动态效果设置。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-30T16:16:03+08:00",
+  "version": "1.9.10",
+  "notes": "GitHub Release v1.9.10：Android 端更新到 1.9.5（versionCode 30），新增全二级页面一镜到底与页面间平滑切换动画，二级页顶栏统一为渐变高斯模糊，返回键、搜索框与分类栏升级为 BiliPai 同款液态玻璃效果并支持跟手拖拽、松手回弹，底栏胶囊可拖拽跟手并半途悬停预览；列表模式切换分组时按方向滑动并错峰入场。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-31T02:28:14+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -10,15 +10,15 @@
   ],
   "windows": {
     "version": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.9/dandan-editor-windows-1.9.3.zip",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.10/dandan-editor-windows-1.9.3.zip",
     "size": 32411012,
     "sha256": "345b867d9c168868482d6f62c39cc9ca5b2a1dff2e9088b3671e393f423415cc"
   },
   "android": {
-    "version_code": 29,
-    "version_name": "1.9.4",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.9/dandan-editor-android-1.9.4.apk",
-    "size": 34203477,
-    "sha256": "24996122f9a2df50fd6365d0d042eb025841c133117539b43f9590332dd3ba3e"
+    "version_code": 30,
+    "version_name": "1.9.5",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.10/dandan-editor-android-1.9.5.apk",
+    "size": 34219857,
+    "sha256": "5f3a6fe0646af0773319b24047a6d04083036f6e3104f8dbc4374b435c96c38c"
   }
 }
