@@ -1,7 +1,7 @@
 {
-  "version": "1.9.10",
-  "notes": "GitHub Release v1.9.10：Android 端更新到 1.9.5（versionCode 30），新增全二级页面一镜到底与页面间平滑切换动画，二级页顶栏统一为渐变高斯模糊，返回键、搜索框与分类栏升级为 BiliPai 同款液态玻璃效果并支持跟手拖拽、松手回弹，底栏胶囊可拖拽跟手并半途悬停预览；列表模式切换分组时按方向滑动并错峰入场。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-31T02:28:14+08:00",
+  "version": "1.9.11",
+  "notes": "GitHub Release v1.9.11：Android 端更新到 1.9.6（versionCode 31），修正页面层级：首页、名称历史、设置是并列独立页面，恢复名称历史与设置页的独立页顶栏（不显示返回键），独立页面之间改为共享轴平滑滑动并保留底栏胶囊拖拽跟手、半途悬停预览；成员管理作为设置页的二级页面，改为从“成员管理”入口按钮锚点一镜到底展开/收回，顶栏改为渐变高斯模糊并配 BiliPai 同款圆形玻璃返回、刷新按钮；名称历史的液态玻璃搜索框与分类栏继续支持跟手拖选和弹簧吸附；列表模式分组切换动画保留。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-31T02:34:58+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -10,15 +10,15 @@
   ],
   "windows": {
     "version": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.10/dandan-editor-windows-1.9.3.zip",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.11/dandan-editor-windows-1.9.3.zip",
     "size": 32411012,
     "sha256": "345b867d9c168868482d6f62c39cc9ca5b2a1dff2e9088b3671e393f423415cc"
   },
   "android": {
-    "version_code": 30,
-    "version_name": "1.9.5",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.10/dandan-editor-android-1.9.5.apk",
-    "size": 34219857,
-    "sha256": "5f3a6fe0646af0773319b24047a6d04083036f6e3104f8dbc4374b435c96c38c"
+    "version_code": 31,
+    "version_name": "1.9.6",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.11/dandan-editor-android-1.9.6.apk",
+    "size": 34219861,
+    "sha256": "1d060ef1d709e1733374cd01bda8c28f3ab0ec148db1e5e970495a6af78f078d"
   }
 }
