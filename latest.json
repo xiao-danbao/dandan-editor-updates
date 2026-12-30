@@ -1,7 +1,7 @@
 {
-  "version": "1.9.8",
-  "notes": "GitHub Release v1.9.8：Android 端更新到 1.9.3（versionCode 28）。首页顶部（标题、副标题、批量按钮与分组栏）改为与名称历史/设置页一致的顶部实化、向下淡出的高斯模糊渐变层，列表滚动时内容从模糊层下方穿过；列表模式按顶部模糊区高度设置首项内边距，卡片模式与空状态同步避让，批量模式标题栏切换时自动适配高度。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-30T15:51:25+08:00",
+  "version": "1.9.9",
+  "notes": "GitHub Release v1.9.9：Android 端更新到 1.9.4（versionCode 29），底栏所有图标接入按语义定制的活泼弹性动效。点击与切换选中时触发：卡面/列表图标翻转并弹性放大；历史时钟左右回摆；设置齿轮带回弹旋转；相机快门按压缩放并轻微晃动；导入加号旋转展开；点击已选中的拍照/导入也会单独反馈，静止时不循环播放，并遵循系统减少动态效果设置。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-30T16:16:03+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -10,15 +10,15 @@
   ],
   "windows": {
     "version": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.8/dandan-editor-windows-1.9.3.zip",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.9/dandan-editor-windows-1.9.3.zip",
     "size": 32411012,
     "sha256": "345b867d9c168868482d6f62c39cc9ca5b2a1dff2e9088b3671e393f423415cc"
   },
   "android": {
-    "version_code": 28,
-    "version_name": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.8/dandan-editor-android-1.9.3.apk",
-    "size": 34187093,
-    "sha256": "0bb85d9ae58ceaaa6cd50475335aab45df692975624695751aa155f265f6abc5"
+    "version_code": 29,
+    "version_name": "1.9.4",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.9/dandan-editor-android-1.9.4.apk",
+    "size": 34203477,
+    "sha256": "24996122f9a2df50fd6365d0d042eb025841c133117539b43f9590332dd3ba3e"
   }
 }
