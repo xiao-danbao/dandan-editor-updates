@@ -1,7 +1,7 @@
 {
-  "version": "1.9.7",
-  "notes": "GitHub Release v1.9.7：Android 端更新到 1.9.2（versionCode 27）。名称历史副标题移除「管理员」字样，改为「共 N 条 · 可查看已删除照片」；名称历史页搜索框与分类栏支持随滚动方向隐藏/出现：列表上滑收起、下滑展开，带高度收缩/展开与淡入淡出、位移组合动画，搜索框聚焦或已有搜索词时锁定展开，顶部下拉时重新显示；底栏「卡面 / 列表」切换按钮在卡片模式显示四宫格图标、列表模式显示列表图标，切换时旧图标旋转收拢、新图标弹性放大回弹；设置页六个分区改为暖纸玻璃折叠卡片，默认全部收起，采用手风琴单开，标题行新增图标、摘要与旋转箭头，展开/收起带高度弹性、淡入淡出与位移动画。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-30T15:34:09+08:00",
+  "version": "1.9.8",
+  "notes": "GitHub Release v1.9.8：Android 端更新到 1.9.3（versionCode 28）。首页顶部（标题、副标题、批量按钮与分组栏）改为与名称历史/设置页一致的顶部实化、向下淡出的高斯模糊渐变层，列表滚动时内容从模糊层下方穿过；列表模式按顶部模糊区高度设置首项内边距，卡片模式与空状态同步避让，批量模式标题栏切换时自动适配高度。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-30T15:51:25+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -10,15 +10,15 @@
   ],
   "windows": {
     "version": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.7/dandan-editor-windows-1.9.3.zip",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.8/dandan-editor-windows-1.9.3.zip",
     "size": 32411012,
     "sha256": "345b867d9c168868482d6f62c39cc9ca5b2a1dff2e9088b3671e393f423415cc"
   },
   "android": {
-    "version_code": 27,
-    "version_name": "1.9.2",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.7/dandan-editor-android-1.9.2.apk",
+    "version_code": 28,
+    "version_name": "1.9.3",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.8/dandan-editor-android-1.9.3.apk",
     "size": 34187093,
-    "sha256": "69e3f30d3a73ca7c7e4d2f2c03d14eddf7d714358f7da72f247a30f4da5ab7b3"
+    "sha256": "0bb85d9ae58ceaaa6cd50475335aab45df692975624695751aa155f265f6abc5"
   }
 }
