@@ -1,7 +1,7 @@
 {
-  "version": "1.9.15",
-  "notes": "GitHub Release v1.9.15：Android 端更新到 1.9.10（versionCode 35），修复底栏胶囊拖拽无法落到拍照、导入与首页的问题：1）拖到拍照/导入动作页签松手时与点击一致，回到首页并打开相机或文件选择；2）拖到首页但预览未成形时也能直接切回首页；3）修正松手速度判定，拖到首页后带轻微反向速度不再被误判为快速甩到拍照页。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
-  "published_at": "2026-12-31T02:57:14+08:00",
+  "version": "1.9.16",
+  "notes": "GitHub Release v1.9.16：Android 端更新到 1.9.11（versionCode 36），彻底修复拖拽无法切回首页的问题：底栏拖动回调改为 rememberUpdatedState 读取最新值，修正离开首页后起拖仍沿用首页旧 pageTarget 的问题，拖到首页松手可正常切回；同时兼容拍照/导入动作页签拖拽松手触发、两页平移切换与设置返回状态保留。Windows 保持 v1.9.3，Web 保持 v1.8.10（https://xiao-danbao.github.io/）。",
+  "published_at": "2026-12-31T12:01:29+08:00",
   "mirrors": [
     "https://ghproxy.io/",
     "https://gh-proxy.org/",
@@ -10,15 +10,15 @@
   ],
   "windows": {
     "version": "1.9.3",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.15/dandan-editor-windows-1.9.3.zip",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.16/dandan-editor-windows-1.9.3.zip",
     "size": 32411012,
     "sha256": "345b867d9c168868482d6f62c39cc9ca5b2a1dff2e9088b3671e393f423415cc"
   },
   "android": {
-    "version_code": 35,
-    "version_name": "1.9.10",
-    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.15/dandan-editor-android-1.9.10.apk",
+    "version_code": 36,
+    "version_name": "1.9.11",
+    "url": "https://github.com/xiao-danbao/dandan-editor-updates/releases/download/v1.9.16/dandan-editor-android-1.9.11.apk",
     "size": 34236241,
-    "sha256": "0ed20c96c9a40dc63e08bc1624ac08c3f2ca70847eed912d4293d163e8388c70"
+    "sha256": "fc7c9b6f2b721ea9fba19c388d68ff200673de7598a29b321b4e3aabd9a58c4c"
   }
 }
